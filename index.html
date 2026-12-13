@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hisaab Splitter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Hisaab Splitter</h1>
+<h2>1. Add friends</h2>
+<form id="memberForm"><input id="member" placeholder="Friend name" required><button>Add friend</button></form>
+<p id="members"></p>
+<h2>2. Add expense</h2>
+<form id="expenseForm">
+<input id="title" placeholder="What was it for?" required>
+<input id="amount" type="number" min="1" placeholder="Amount (Rs)" required>
+<select id="payer" required></select>
+<div id="sharers"></div>
+<button>Add expense</button>
+</form>
+<p id="error"></p>
+<ul id="expenses"></ul>
+<h2>3. Who pays whom</h2>
+<ul id="settlements"></ul>
+<button id="reset">Reset all</button>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
